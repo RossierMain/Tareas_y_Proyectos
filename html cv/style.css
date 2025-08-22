@@ -1,0 +1,117 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(230, 227, 227);
+}
+main{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap:15px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px ;
+}
+
+.foto{
+    width: 200px;
+    height: 200px;
+    box-shadow: 0 4px 16px rgba(48, 1, 1, 0.15);
+    border-radius: 6000px;
+}
+h3{
+    display: flex;
+    align-items: center;
+}
+.nombre h2{
+    font-size: 20px;
+    color:rgb(170, 170, 170);
+    font-weight: lighter;
+}
+.nombre h1{
+    font-weight: lighter;
+}
+.icon{
+    width: 25px;
+    padding: 2px;
+}
+.logo{
+    width: 20px;
+}
+.caracteristicas{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.foto-descripcion h4{
+    font-weight:normal;
+}
+.foto-descripcion{
+    grid-area: descripcion;
+}
+a{
+    color:black;
+    text-decoration-line: none;
+}
+.portfolio_enlace{
+    color: rgb(202, 15, 46);
+}
+.contacto{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    grid-area: contacto;
+}
+.contacto ul{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.lista{
+    padding-left:40px ;
+}
+.nombre{
+    grid-area: nombre;
+    border-bottom: 2px solid black;
+    padding-bottom: 10px;
+}
+.info{
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.educacion{
+    grid-area: educacion;
+}
+@media (min-width: 600px) {
+    main{
+        display: grid;
+        grid-template-columns: 1.5fr 0.1fr 2fr;
+        grid-template-rows: 0.5fr 0.5fr 1.fr .5fr 2fr;
+        grid-template-areas:
+        "foto nombre nombre"
+        "foto . info"
+        "descripcion . info"
+        "educacion . info"
+        ". . contacto";
+    }
+.foto-section{
+    grid-area: foto;
+    align-items: center;
+    display: flex;
+}
+}
